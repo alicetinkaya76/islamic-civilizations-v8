@@ -10,7 +10,7 @@ window.DECK = {
     "fr": "Les fondements de la vie spirituelle"
    },
    "start": 0,
-   "count": 7,
+   "count": 10,
    "art": "v6-konya"
   },
   {
@@ -22,7 +22,7 @@ window.DECK = {
     "de": "Die Infrastruktur des Wissens",
     "fr": "Les institutions du savoir"
    },
-   "start": 7,
+   "start": 10,
    "count": 4,
    "art": "library"
   },
@@ -35,7 +35,7 @@ window.DECK = {
     "de": "Die Wurzeln der Vernunft",
     "fr": "Les racines de la raison"
    },
-   "start": 11,
+   "start": 14,
    "count": 5,
    "art": "maths"
   },
@@ -48,7 +48,7 @@ window.DECK = {
     "de": "Astronomie und Navigation",
     "fr": "Astronomie et navigation"
    },
-   "start": 16,
+   "start": 19,
    "count": 5,
    "art": "maragha"
   },
@@ -61,7 +61,7 @@ window.DECK = {
     "de": "Physik, Optik und Technik",
     "fr": "Physique, optique et ingénierie"
    },
-   "start": 21,
+   "start": 24,
    "count": 4,
    "art": "v3-iris"
   },
@@ -74,7 +74,7 @@ window.DECK = {
     "de": "Der Duft der Wissenschaft",
     "fr": "Le parfum de la science"
    },
-   "start": 25,
+   "start": 28,
    "count": 3,
    "art": "v3-perfumery"
   },
@@ -87,7 +87,7 @@ window.DECK = {
     "de": "Medizin in der islamischen Welt",
     "fr": "La médecine dans le monde islamique"
    },
-   "start": 28,
+   "start": 31,
    "count": 5,
    "art": "hospital"
   },
@@ -100,7 +100,7 @@ window.DECK = {
     "de": "Philosophie und Wissensvermittlung",
     "fr": "Philosophie et transmission"
    },
-   "start": 33,
+   "start": 36,
    "count": 3,
    "art": "v3-disputation"
   },
@@ -113,8 +113,8 @@ window.DECK = {
     "de": "Die Wurzeln der feinen Lebensart",
     "fr": "Les origines du raffinement"
    },
-   "start": 36,
-   "count": 7,
+   "start": 39,
+   "count": 10,
    "art": "grove"
   },
   {
@@ -126,7 +126,7 @@ window.DECK = {
     "de": "Die Reise der Wörter",
     "fr": "Le voyage des mots"
    },
-   "start": 43,
+   "start": 49,
    "count": 3,
    "art": "caravan"
   },
@@ -139,7 +139,7 @@ window.DECK = {
     "de": "Verborgene Geschichten",
     "fr": "Histoires méconnues"
    },
-   "start": 46,
+   "start": 52,
    "count": 3,
    "art": "lantern"
   },
@@ -152,7 +152,7 @@ window.DECK = {
     "de": "Ihr Teil der Geschichte",
     "fr": "Votre place dans l’histoire"
    },
-   "start": 49,
+   "start": 55,
    "count": 1,
    "art": "v3-konya2"
   }
@@ -311,6 +311,216 @@ window.DECK = {
      "v3-harbor.webp"
     ],
     "image": "v3-desert.webp"
+   }
+  },
+  {
+   "id": 801,
+   "ch": 0,
+   "title": {
+    "tr": "Kitap ve Sünnet",
+    "en": "The Qur’an and the Sunnah",
+    "es": "El Corán y la Sunna",
+    "de": "Koran und Sunna",
+    "fr": "Le Coran et la Sunna"
+   },
+   "rows": [
+    {
+     "tr": "İslam medeniyeti, Allah’ın kitabı Kur’an ve Hz. Muhammed’in sünneti üzerine kurulmuştur.",
+     "en": "Islamic civilisation was built on the Qur’an, the Book of God, and the Sunnah, the example set by the Prophet Muhammad.",
+     "es": "La civilización islámica se fundó en el Corán, el Libro de Dios, y en la Sunna, el ejemplo del profeta Muhammad.",
+     "de": "Die islamische Zivilisation gründet auf dem Koran, dem Buch Gottes, und der Sunna, dem Vorbild des Propheten Muhammad.",
+     "fr": "La civilisation islamique s’est bâtie sur le Coran, le Livre de Dieu, et sur la Sunna, l’exemple du prophète Muhammad.",
+     "panorama": true
+    },
+    {
+     "ref": "Ṣād · 38:29",
+     "ar": "كِتَابٌ أَنْزَلْنَاهُ إِلَيْكَ مُبَارَكٌ لِيَدَّبَّرُوا آيَاتِهِ وَلِيَتَذَكَّرَ أُولُو الْأَلْبَابِ",
+     "tr": "Bu, ayetleri üzerinde derinlemesine düşünsünler ve akıl sahipleri öğüt alsınlar diye sana indirdiğimiz bereketli bir kitaptır.",
+     "en": "This is a blessed Book We have sent down to you so that people may ponder its verses and those of understanding may take heed.",
+     "es": "Este es un Libro bendito que te hemos revelado para que mediten sobre sus aleyas y quienes tienen entendimiento aprendan de ellas.",
+     "de": "Dies ist ein gesegnetes Buch, das Wir zu dir herabgesandt haben, damit die Menschen über seine Verse nachdenken und die Verständigen sich mahnen lassen.",
+     "fr": "Voici un Livre béni que Nous avons fait descendre vers toi pour que les hommes méditent ses versets et que les doués de raison en tirent une leçon.",
+     "url": "https://quran.com/38/29",
+     "kind": "verse"
+    },
+    {
+     "ref": "Al-Aḥzāb · 33:21",
+     "ar": "لَقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ لِمَنْ كَانَ يَرْجُو اللَّهَ وَالْيَوْمَ الْآخِرَ وَذَكَرَ اللَّهَ كَثِيرًا",
+     "tr": "Andolsun, içinizden Allah’a ve ahiret gününe umut bağlayan ve Allah’ı çokça anan kimseler için Allah’ın elçisinde güzel bir örnek vardır.",
+     "en": "In the Messenger of Allah you have an excellent example, for whoever places their hope in Allah and the Last Day and remembers Allah often.",
+     "es": "En el Mensajero de Alá tenéis, ciertamente, un hermoso ejemplo para quien pone su esperanza en Alá y en el Último Día y recuerda a Alá con frecuencia.",
+     "de": "Im Gesandten Allahs habt ihr wahrlich ein schönes Vorbild, ihr, die ihr auf Allah und den Jüngsten Tag hofft und Allahs häufig gedenkt.",
+     "fr": "Vous avez assurément dans le Messager de Dieu un bel exemple pour quiconque espère en Dieu et au Jour dernier et se souvient souvent de Dieu.",
+     "url": "https://quran.com/33/21",
+     "kind": "verse"
+    }
+   ],
+   "pics": [
+    "temel-kitap.webp",
+    "temel-kitap.webp",
+    "temel-kitap.webp"
+   ],
+   "image": "temel-kitap.webp",
+   "more": {
+    "id": 801,
+    "ch": 0,
+    "title": {
+     "tr": "Kitap ve Sünnet",
+     "en": "The Qur’an and the Sunnah",
+     "es": "El Corán y la Sunna",
+     "de": "Koran und Sunna",
+     "fr": "Le Coran et la Sunna"
+    },
+    "rows": [
+     {
+      "tr": "Sâd suresinde tedebbür, ayetler üzerinde derinlemesine düşünmektir. Ahzâb suresindeki üsve-i hasene, izlenecek güzel örnektir.",
+      "en": "Tadabbur means reflecting deeply on the verses. Uswa ḥasana describes a beautiful example to follow.",
+      "es": "Tadabbur significa meditar a fondo sobre las aleyas. Uswa hasana es un bello ejemplo que seguir.",
+      "de": "Tadabbur bedeutet, über die Verse gründlich nachzudenken. Uswa ḥasana bezeichnet ein schönes Vorbild.",
+      "fr": "Le tadabbur invite à méditer les versets en profondeur. Uswa ḥasana désigne un bel exemple à suivre.",
+      "panorama": true
+     }
+    ],
+    "pics": [
+     "temel-kitap.webp"
+    ],
+    "image": "temel-kitap.webp"
+   }
+  },
+  {
+   "id": 802,
+   "ch": 0,
+   "title": {
+    "tr": "Kemeri hangi taş taşır?",
+    "en": "Which stone holds up the arch?",
+    "es": "¿Qué piedra sostiene el arco?",
+    "de": "Welcher Stein trägt den Bogen?",
+    "fr": "Quelle pierre soutient l’arc ?"
+   },
+   "rows": [
+    {
+     "tr": "Ortadaki taşı buldunuz. Peki, iki yanındaki taşlar çekilirse o taş yerinde kalabilir mi?",
+     "en": "You found the keystone. What would hold it in place if the stones beside it were gone?",
+     "es": "Ya ves la piedra central. ¿Qué la sostendría si faltaran las de ambos lados?",
+     "de": "Der Schlussstein sitzt in der Mitte. Was hielte ihn, wenn die Steine neben ihm fehlten?",
+     "fr": "Voici la clé de voûte. Sans les pierres de chaque côté, qu’est-ce qui la maintiendrait en place ?",
+     "panorama": true
+    },
+    {
+     "ref": "Ṣaḥīḥ al-Bukhārī · 481",
+     "ar": "«إِنَّ الْمُؤْمِنَ لِلْمُؤْمِنِ كَالْبُنْيَانِ، يَشُدُّ بَعْضُهُ بَعْضًا». وَشَبَّكَ أَصَابِعَهُ.",
+     "tr": "“Mümin, mümin için parçaları birbirini sağlamlaştıran bir bina gibidir.” Hazreti Peygamber parmaklarını birbirine geçirdi.",
+     "en": "“One believer is to another like a building whose parts strengthen one another.” The Prophet interlaced his fingers.",
+     "es": "«Un creyente es para otro como un edificio cuyas partes se refuerzan entre sí». El Profeta entrelazó los dedos.",
+     "de": "„Ein Gläubiger ist für den anderen wie ein Bauwerk, dessen Teile einander stützen.“ Der Prophet verschränkte die Finger ineinander.",
+     "fr": "« Le croyant est pour l’autre croyant comme un édifice dont les parties se renforcent mutuellement. » Le Prophète entrelaça ses doigts.",
+     "url": "https://sunnah.com/bukhari:481",
+     "kind": "hadith"
+    }
+   ],
+   "pics": [
+    "temel-kemer.webp",
+    "temel-kemer.webp"
+   ],
+   "image": "temel-kemer.webp",
+   "more": {
+    "id": 802,
+    "ch": 0,
+    "title": {
+     "tr": "Kemeri hangi taş taşır?",
+     "en": "Which stone holds up the arch?",
+     "es": "¿Qué piedra sostiene el arco?",
+     "de": "Welcher Stein trägt den Bogen?",
+     "fr": "Quelle pierre soutient l’arc ?"
+    },
+    "rows": [
+     {
+      "tr": "Parmaklarınızı birbirine geçirin. Bugün burada kimin desteğiyle oturduğunuzu düşünün.",
+      "en": "Interlace your fingers. Whose support made it possible for you to be here today?",
+      "es": "Entrelaza los dedos. ¿Quién te ayudó a estar aquí hoy?",
+      "de": "Verschränken Sie die Finger. Wer hat es Ihnen ermöglicht, heute hier zu sein?",
+      "fr": "Entrelacez vos doigts. Grâce à qui avez-vous pu être ici aujourd’hui ?",
+      "panorama": true
+     }
+    ],
+    "pics": [
+     "temel-kemer.webp"
+    ],
+    "image": "temel-kemer.webp"
+   }
+  },
+  {
+   "id": 803,
+   "ch": 0,
+   "title": {
+    "tr": "Bir ömür ders halkasında",
+    "en": "A lifetime of teaching",
+    "es": "Toda una vida enseñando",
+    "de": "Ein Leben für die Lehre",
+    "fr": "Une vie à enseigner"
+   },
+   "rows": [
+    {
+     "tr": "Ebû Abdurrahman es-Sülemî yıllarca Kur’an öğretti. Onu tekrar tekrar talebelerinin yanına getiren hangi sözdü?",
+     "en": "Abu Abd al-Rahman al-Sulami taught the Qur’an for years. What words kept bringing him back to his students?",
+     "es": "Abu Abderramán al-Sulamí enseñó el Corán durante años. ¿Qué palabras lo hacían volver a sus alumnos?",
+     "de": "Abū ʿAbd ar-Raḥmān as-Sulamī lehrte jahrelang den Koran. Welche Worte führten ihn immer wieder zu seinen Schülern?",
+     "fr": "Abou Abd ar-Rahman al-Sulami a enseigné le Coran pendant des années. Quelles paroles le ramenaient auprès de ses élèves ?",
+     "panorama": true
+    },
+    {
+     "ref": "Ṣaḥīḥ al-Bukhārī · 5027",
+     "ar": "«خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ».",
+     "tr": "“Sizin en hayırlınız, Kur’an’ı öğrenen ve öğretendir.”",
+     "en": "“The best among you are those who learn the Qur’an and teach it.”",
+     "es": "«Los mejores de entre vosotros son quienes aprenden el Corán y lo enseñan».",
+     "de": "„Die Besten unter euch sind diejenigen, die den Koran lernen und ihn lehren.“",
+     "fr": "« Les meilleurs d’entre vous sont ceux qui apprennent le Coran et l’enseignent. »",
+     "url": "https://sunnah.com/bukhari:5027",
+     "kind": "hadith"
+    },
+    {
+     "ref": "Ṣaḥīḥ al-Bukhārī · 5027",
+     "ar": "قَالَ وَأَقْرَأَ أَبُو عَبْدِ الرَّحْمَنِ فِي إِمْرَةِ عُثْمَانَ حَتَّى كَانَ الْحَجَّاجُ، قَالَ وَذَاكَ الَّذِي أَقْعَدَنِي مَقْعَدِي هَذَا.",
+     "tr": "Ebû Abdurrahman, Hazreti Osman’ın halifeliğinden Haccâc dönemine kadar Kur’an öğretti. “Beni buraya, bu ders halkasının başına oturtan işte o sözdür” dedi.",
+     "en": "The narrator relates that Abu Abd al-Rahman taught the Qur’an from the caliphate of Uthman until the time of al-Hajjaj. He said, “Those words are what brought me to this seat.”",
+     "es": "El narrador cuenta que Abu Abderramán enseñó el Corán desde el califato de Uzmán hasta la época de Al Hayay. «Esas palabras me hicieron ocupar este asiento», dijo.",
+     "de": "Abū ʿAbd ar-Raḥmān lehrte vom Kalifat ʿUthmāns bis zur Zeit al-Ḥadschdschādschs den Koran. „Diese Worte haben mich an diesen Platz gebracht“, sagte er.",
+     "fr": "Abou Abd ar-Rahman enseigna le Coran du califat d’Outhman jusqu’à l’époque d’al-Hajjaj. « Ce sont ces paroles qui m’ont fait prendre place ici », dit-il.",
+     "url": "https://sunnah.com/bukhari:5027",
+     "kind": "account"
+    }
+   ],
+   "pics": [
+    "temel-halka.webp",
+    "temel-halka.webp",
+    "temel-halka.webp"
+   ],
+   "image": "temel-halka.webp",
+   "more": {
+    "id": 803,
+    "ch": 0,
+    "title": {
+     "tr": "Bir ömür ders halkasında",
+     "en": "A lifetime of teaching",
+     "es": "Toda una vida enseñando",
+     "de": "Ein Leben für die Lehre",
+     "fr": "Une vie à enseigner"
+    },
+    "rows": [
+     {
+      "tr": "Hadis bize bir söz ulaştırıyor. Râvinin hatırası, o sözün bir insanın günlerini nasıl şekillendirdiğini gösteriyor.",
+      "en": "The hadith preserves the Prophet’s words. The teacher’s memory shows how they shaped his days.",
+      "es": "El hadiz conserva las palabras del Profeta. El recuerdo del maestro muestra cómo guiaron sus días.",
+      "de": "Der Hadith bewahrt die Worte des Propheten. Die Erinnerung des Lehrers zeigt, wie sie seinen Alltag prägten.",
+      "fr": "Le hadith conserve les paroles du Prophète. Le souvenir du maître montre comment elles ont guidé ses journées.",
+      "panorama": true
+     }
+    ],
+    "pics": [
+     "temel-halka.webp"
+    ],
+    "image": "temel-halka.webp"
    }
   },
   {
@@ -4500,6 +4710,241 @@ window.DECK = {
      "v3-cutstone.webp"
     ],
     "image": "v3-cutstone.webp"
+   }
+  },
+  {
+   "id": 804,
+   "ch": 8,
+   "title": {
+    "tr": "Hattatın ölçüsü",
+    "en": "The calligrapher’s measure",
+    "es": "La medida del calígrafo",
+    "de": "Das Maß des Kalligrafen",
+    "fr": "La mesure du calligraphe"
+   },
+   "rows": [
+    {
+     "tr": "Kamış kalemin bıraktığı şu küçücük izle bir harfin boyunu nasıl ölçersiniz?",
+     "en": "How could a calligrapher measure the height of a letter with this tiny mark left by a reed pen?",
+     "es": "¿Cómo medirías la altura de una letra con esta diminuta marca del cálamo?",
+     "de": "Wie lässt sich mit dieser winzigen Spur eines Schreibrohrs die Höhe eines Buchstabens messen?",
+     "fr": "Comment mesurer la hauteur d’une lettre avec cette petite empreinte du calame ?",
+     "panorama": true,
+     "pen": true,
+     "source": "https://islamansiklopedisi.org.tr/kalem"
+    },
+    {
+     "tr": "Sülüs yazıda elif yedi nokta boyundadır. Kalemin ağzı iki kat genişleyince elif de nokta da büyür. İki sıradaki noktaları sayın.",
+     "en": "In thuluth script, the alif is seven dots tall. Double the nib width and both the letter and the dots grow. Count the dots on each side.",
+     "es": "En la escritura thuluth, la letra álif mide siete puntos. Al duplicar el ancho del cálamo crecen la letra y los puntos. Cuenta las dos filas.",
+     "de": "In der Thuluth-Schrift ist das Alif sieben Punkte hoch. Bei doppelter Federbreite wachsen Buchstabe und Punkte mit. Zählen Sie nach.",
+     "fr": "En écriture thuluth, l’alif mesure sept points. Si la largeur du bec double, la lettre et les points grandissent ensemble. Comptez les deux rangées.",
+     "panel": "alif",
+     "source": "https://islamansiklopedisi.org.tr/sulus"
+    }
+   ],
+   "pics": [
+    "hat-kalem.webp",
+    "hat-kalem.webp"
+   ],
+   "image": "hat-kalem.webp",
+   "more": {
+    "id": 804,
+    "ch": 8,
+    "title": {
+     "tr": "Hattatın ölçüsü",
+     "en": "The calligrapher’s measure",
+     "es": "La medida del calígrafo",
+     "de": "Das Maß des Kalligrafen",
+     "fr": "La mesure du calligraphe"
+    },
+    "rows": [
+     {
+      "tr": "Noktanın büyüklüğünü kalemin ağzı belirler. Elifin kaç nokta olacağını ise hat üslubu belirler.",
+      "en": "The nib determines the size of a dot. The style of script determines how many dots make an alif.",
+      "es": "El ancho del cálamo determina el tamaño del punto. El estilo de escritura determina cuántos puntos mide el álif.",
+      "de": "Die Federbreite bestimmt die Größe des Punktes. Die Schriftart bestimmt, wie viele Punkte ein Alif misst.",
+      "fr": "La largeur du bec fixe la taille du point. Le style d’écriture détermine le nombre de points que mesure l’alif.",
+      "panel": "alif",
+      "source": "https://islamansiklopedisi.org.tr/sulus"
+     }
+    ],
+    "pics": [
+     "hat-kalem.webp"
+    ],
+    "image": "hat-kalem.webp"
+   }
+  },
+  {
+   "id": 805,
+   "ch": 8,
+   "title": {
+    "tr": "Yazı mı, desen mi?",
+    "en": "Writing or pattern?",
+    "es": "¿Letras o dibujo?",
+    "de": "Schrift oder Muster?",
+    "fr": "Écriture ou motif ?"
+   },
+   "rows": [
+    {
+     "tr": "1859 tarihli bu Osmanlı levhasının iki yanına bakın. İlk bakışta birer labirent mi gördünüz? Siyah çizgiler aslında harf.",
+     "en": "Look at the ends of this Ottoman panel from 1859. Did you see two mazes? Those black lines are letters.",
+     "es": "Mira los extremos de este panel otomano de 1859. ¿Viste dos laberintos? Las líneas negras son letras.",
+     "de": "Sehen Sie an den Seiten dieser osmanischen Tafel von 1859 zwei Labyrinthe? Die schwarzen Linien sind Buchstaben.",
+     "fr": "Aux deux extrémités de ce panneau ottoman de 1859, voyez-vous deux labyrinthes ? Ces traits noirs sont des lettres.",
+     "panel": "panel",
+     "source": "https://www.metmuseum.org/art/collection/search/910579"
+    },
+    {
+     "tr": "Yanlarda kare kûfî, ortada müsennâ. Ortadaki yazının bir yarısı, ötekinin aynadaki yansıması gibi.",
+     "en": "Square Kufic fills the sides. In the centre, one half of the lettering mirrors the other. This is called muthannā.",
+     "es": "A ambos lados hay cúfico cuadrado. En el centro, una mitad de la escritura refleja la otra. Esta técnica se llama muthannā.",
+     "de": "An den Seiten steht Quadratkufi. In der Mitte spiegelt eine Hälfte der Schrift die andere. Diese Technik heißt Muthannā.",
+     "fr": "Sur les côtés, du coufique carré. Au centre, une moitié de l’écriture reflète l’autre. Cette technique s’appelle le muthannā.",
+     "panel": "mirror",
+     "source": "https://www.metmuseum.org/art/collection/search/910579"
+    }
+   ],
+   "pics": [
+    "hat-levha.webp",
+    "hat-levha.webp"
+   ],
+   "image": "hat-levha.webp",
+   "more": {
+    "id": 805,
+    "ch": 8,
+    "title": {
+     "tr": "Yazı mı, desen mi?",
+     "en": "Writing or pattern?",
+     "es": "¿Letras o dibujo?",
+     "de": "Schrift oder Muster?",
+     "fr": "Écriture ou motif ?"
+    },
+    "rows": [
+     {
+      "tr": "Bu tavus kuşunun kuyruğunda divanî hatla bir Osmanlı sultanına iyi dilekler yazılı. Yazı, kuyruğun ortasında yön değiştiriyor.",
+      "en": "A blessing for an Ottoman sultan follows the peacock’s tail in divani script. Halfway round, the writing changes direction.",
+      "es": "Una bendición para un sultán otomano recorre la cola del pavo real en escritura divaní. A mitad de camino, la escritura cambia de dirección.",
+      "de": "Ein Segenswunsch für einen osmanischen Sultan folgt in Diwani-Schrift dem Pfauenschweif. Auf halbem Weg wechselt die Schrift die Richtung.",
+      "fr": "Une bénédiction pour un sultan ottoman suit la queue du paon en écriture divani. À mi-chemin, l’écriture change de sens.",
+      "panel": "bird",
+      "source": "https://www.metmuseum.org/art/collection/search/451978",
+      "heading": {
+       "tr": "Tüylerin arasındaki dua",
+       "en": "A blessing in the feathers",
+       "es": "Una bendición entre plumas",
+       "de": "Ein Segen im Gefieder",
+       "fr": "Une bénédiction dans les plumes"
+      }
+     }
+    ],
+    "pics": [
+     "hat-tavus.webp"
+    ],
+    "image": "hat-tavus.webp"
+   }
+  },
+  {
+   "id": 806,
+   "ch": 8,
+   "title": {
+    "tr": "Yıldızdan yıldıza",
+    "en": "From star to star",
+    "es": "De estrella en estrella",
+    "de": "Von Stern zu Stern",
+    "fr": "D’une étoile à l’autre"
+   },
+   "rows": [
+    {
+     "tr": "İsfahan’da Darb-ı İmam’ın çini mozaiği. Önce kalın siyah çizgileri izleyin. Aralarındaki küçük yıldızları da görebiliyor musunuz?",
+     "en": "At Darb-i Imam in Isfahan, follow the thick black lines of the mosaic. Can you also see the little stars between them?",
+     "es": "En el mosaico de Darb-e Imam, en Isfahán, sigue las líneas negras gruesas. ¿Ves las estrellas pequeñas que hay entre ellas?",
+     "de": "Folgen Sie den dicken schwarzen Linien am Darb-i Imam in Isfahan. Erkennen Sie die kleinen Sterne dazwischen?",
+     "fr": "Sur la mosaïque de Darb-e Imam à Ispahan, suivez les traits noirs épais. Voyez-vous les petites étoiles entre eux ?",
+     "panel": "tile",
+     "source": "https://tilings.math.uni-bielefeld.de/substitution/darb-i-imam-shrine/",
+     "heading": {
+      "tr": "İki ölçekte bir desen",
+      "en": "One pattern, two scales",
+      "es": "Un diseño a dos escalas",
+      "de": "Zwei Maßstäbe",
+      "fr": "Deux échelles"
+     }
+    },
+    {
+     "tr": "Sekiz köşeli bir yıldızla başlayalım. Her ucun ötesine aynı yıldızın dörtte biri genişliğinde bir kopyasını koyalım.",
+     "en": "Start with an eight-pointed star. Just beyond each tip, place a copy one quarter as wide.",
+     "es": "Empecemos con una estrella de ocho puntas. Más allá de cada punta, coloquemos una copia de un cuarto de su anchura.",
+     "de": "Beginnen wir mit einem achtzackigen Stern. Hinter jede Spitze setzen wir eine Kopie mit einem Viertel der Breite.",
+     "fr": "Partons d’une étoile à huit branches. Au-delà de chaque pointe, plaçons une copie dont la largeur est divisée par quatre.",
+     "panel": "star0"
+    },
+    {
+     "tr": "Sekiz yeni yıldızımız var. Her biri kendi çevresine sekiz yıldız daha çağırsa kaç yeni yıldız görürdük?",
+     "en": "Eight new stars have appeared. If each one grew eight more around it, how many new stars would we see?",
+     "es": "Ya hay ocho estrellas nuevas. Si alrededor de cada una nacieran ocho más, ¿cuántas estrellas nuevas veríamos?",
+     "de": "Acht neue Sterne sind da. Wenn um jeden acht weitere entstehen, wie viele kommen hinzu?",
+     "fr": "Huit nouvelles étoiles sont apparues. Si chacune s’entourait de huit autres étoiles, combien s’en ajouterait-il ?",
+     "panel": "star1"
+    },
+    {
+     "tr": "8 × 8 = 64 yeni yıldız. En üstteki gruba bakın. Büyük deseni daha küçük ölçekte yeniden görüyor musunuz?",
+     "en": "8 × 8 gives us 64 new stars. Look at the top cluster. Can you find the larger pattern again on a smaller scale?",
+     "es": "8 × 8 son 64 estrellas nuevas. Mira el grupo de arriba. ¿Reconoces el mismo diseño a menor escala?",
+     "de": "8 × 8 ergibt 64 neue Sterne. Sehen Sie oben das große Muster im Kleinen wieder?",
+     "fr": "8 × 8 font 64 nouvelles étoiles. Dans le groupe du haut, reconnaissez-vous le grand motif en plus petit ?",
+     "panel": "star2"
+    },
+    {
+     "tr": "512 yıldız daha. Bir parçanın, bütündeki düzeni daha küçük ölçekte tekrarlamasına özbenzerlik denir. Pek çok fraktalda bunu görürüz.",
+     "en": "Another 512 stars. When a part repeats the pattern of the whole at a smaller scale, we call it self-similarity. Many fractals have this property.",
+     "es": "Otras 512 estrellas. Cuando una parte repite a menor escala la forma del conjunto, hablamos de autosimilitud. Muchos fractales la presentan.",
+     "de": "Weitere 512 Sterne. Wiederholt ein Teil die Form des Ganzen im Kleinen, spricht man von Selbstähnlichkeit. Viele Fraktale zeigen sie.",
+     "fr": "Encore 512 étoiles. Quand une partie reproduit le motif de l’ensemble en plus petit, on parle d’autosimilarité. Beaucoup de fractales ont cette propriété.",
+     "panel": "star3",
+     "source": "https://mathigon.org/course/fractals/introduction",
+     "heading": {
+      "tr": "Fraktallar ve özbenzerlik",
+      "en": "Fractals and self-similarity",
+      "es": "Fractales y autosimilitud",
+      "de": "Fraktale und Selbstähnlichkeit",
+      "fr": "Fractales et autosimilarité"
+     }
+    }
+   ],
+   "pics": [
+    "hat-isfahan.jpg",
+    "hat-yildiz.webp",
+    "hat-yildiz.webp",
+    "hat-yildiz.webp",
+    "hat-yildiz.webp"
+   ],
+   "image": "hat-isfahan.jpg",
+   "more": {
+    "id": 806,
+    "ch": 8,
+    "title": {
+     "tr": "Yıldızdan yıldıza",
+     "en": "From star to star",
+     "es": "De estrella en estrella",
+     "de": "Von Stern zu Stern",
+     "fr": "D’une étoile à l’autre"
+    },
+    "rows": [
+     {
+      "tr": "Desenin tamamında 1 + 8 + 64 + 512 = 585 yıldız var. Bir adım daha atsaydık 4.096 yeni yıldız eklenirdi.",
+      "en": "There are 1 + 8 + 64 + 512 = 585 stars. One more step would add 4,096 new ones.",
+      "es": "Hay 1 + 8 + 64 + 512 = 585 estrellas. Un paso más añadiría otras 4096.",
+      "de": "Wir zählen 1 + 8 + 64 + 512 = 585 Sterne. Ein weiterer Schritt ergäbe 4096 zusätzliche Sterne.",
+      "fr": "Il y a 1 + 8 + 64 + 512 = 585 étoiles. Une étape de plus en ajouterait 4 096.",
+      "panel": "branch",
+      "source": "https://mathigon.org/course/fractals/introduction"
+     }
+    ],
+    "pics": [
+     "hat-yildiz.webp"
+    ],
+    "image": "hat-yildiz.webp"
    }
   },
   {

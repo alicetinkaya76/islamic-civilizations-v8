@@ -127,6 +127,7 @@ function diagram(id,index){
 }
 const arabic={14:'کاروان',15:'الجبر',16:'سكّر',17:'قهوة',18:'الكحل',29:'بيت الحكمة',52:'صفر',78:'الكحل',86:'الجبر',130:'الجبر',151:'شكراً'};
 const kindLabels={
+ account:{tr:'Râvinin hatırası',en:'The narrator’s recollection',es:'Recuerdo del narrador',de:'Erinnerung des Überlieferers',fr:'Souvenir du narrateur'},
  verse:{de:'Koran',fr:'Coran',en:'Qur’an',tr:'Kur’an-ı Kerim',es:'Corán'},
  hadith:{de:'Hadith',fr:'Hadith',en:'Hadith',tr:'Hadis',es:'Hadiz'},
  weak:{de:'Schwache Überlieferungskette',fr:'Chaîne de transmission faible',en:'Weak chain of transmission',tr:'İsnadı zayıf rivayet',es:'Cadena de transmisión débil'}
@@ -146,8 +147,8 @@ function drawSlide({p,k,pair}){
  const s=slides[p],langs=pair.split('-'),i=s.id,chapter=chapters[s.ch],r=s.rows[k],art=s.pics[k],l=langs[0],w=labels4[l];
  if(r.ref){drawReading(r,langs,p,k);return}
  const heading=r.heading||s.title,hero=(i===0||!!r.final)&&!isDetail();
- const custom=diagram6(r,langs,art)||illustration5(r,langs,art),map=r.quiz||r.zoom||r.diagram||r.orbit||r.experiment||r.model8||r.triad||r.stele,face=/^p[0-9]/.test(art),photo=art.endsWith('.jpg');
- const style=hero?'cover':map?'chart':r.museum?'folio piece':photo?'photo':face?'folio':r.word||r.listen||r.tale?'object':([2,22,26,37,39,46,77,104,112,115,117,140,149].includes(i)||r.tale)&&!isDetail()?'vista':'object';
+ const custom=atelierPanel(r,art)||diagram6(r,langs,art)||illustration5(r,langs,art),map=r.panel||r.quiz||r.zoom||r.diagram||r.orbit||r.experiment||r.model8||r.triad||r.stele,face=/^p[0-9]/.test(art),photo=art.endsWith('.jpg');
+ const style=r.panorama?'vista':hero?'cover':map?'chart':r.museum?'folio piece':photo?'photo':face?'folio':r.word||r.listen||r.tale?'object':([2,22,26,37,39,46,77,104,112,115,117,140,149].includes(i)||r.tale)&&!isDetail()?'vista':'object';
  const chapterName=hero?'Konya · Selçuk University':chapter.roman+' &nbsp; / &nbsp; '+safe(chapter.title[l]);
  const source=r.source?'<a class="story-source" target="_blank" rel="noopener noreferrer" href="'+safe(r.source)+'">'+w[5]+' ↗</a>':'';
  const title=langs.map(a=>'<div lang="'+a+'">'+safe(heading[a])+'</div>').join('');
@@ -156,7 +157,7 @@ function drawSlide({p,k,pair}){
  const rubric=hero&&i===0?{tr:'Bilim, Edebiyat ve Sanat',de:'Wissenschaft, Literatur und Kunst',fr:'Sciences, littérature et arts',en:'Science, Literature & Art',es:'Ciencia, literatura y arte'}[l]:isDetail()?w[2]+' &nbsp; '+(k+1)+' / '+steps(s):'';
  const model=custom||(r.orbit?tusi():r.diagram?'<div class="model">'+diagram(...r.diagram)+'</div>':photo?'<div class="plate"><img src="art/'+art+'" alt=""></div>':'');
  const left=style==='folio'&&[58,72,93,105].includes(i);
- stage.innerHTML='<article class="slide '+style+(r.condense?' mist':'')+(left?' left':'')+(langs.length===1?' solo':'')+(isDetail()?' extra':'')+'">'+
+ stage.innerHTML='<article class="slide '+style+(r.panel&&/^(star|branch)/.test(r.panel)?' folio starview8':'')+(r.panorama?' foundation8':'')+(r.pen?' reed8':'')+(r.panel?' withArt8 '+(r.panel==='panel'?'wide8':['mirror','bird','tile'].includes(r.panel)?'narrow8':''):'')+(r.condense?' mist':'')+(left?' left':'')+(langs.length===1?' solo':'')+(isDetail()?' extra':'')+'">'+
  '<div class="landscape" style="background-image:url(art/'+art+')"></div><div class="veil"></div>'+model+
  '<div class="mast"><img src="rosette.svg" alt="">Spirit Program<span>'+chapterName+'</span>'+source+'<small>'+count(p+1)+' / '+slides.length+'</small></div>'+
  '<div class="nameblock">'+(rubric?'<div class="rubric">'+rubric+'</div>':'')+'<div class="titles">'+title+'</div>'+word+
@@ -269,6 +270,8 @@ function readingArt(s,k,langs,r){
  const sName=s.pics[k].split('.')[0];
  const ix=['ishtar','sin','shamash'].indexOf(sName);
  const a=stage.firstElementChild;
+ if(r.kind==='account')a.classList.add('story8');
+ if(s.id===801)a.classList.add('sacred8');
  if(s.id===8)a.classList.add('nightText');
  if(s.id===4)a.classList.add('indigo');
  if(ix<0)return;
@@ -419,4 +422,124 @@ function badge7(p,k,l){
  const f=mechanism7(p,k);if(!f)return '';
  const w=reel7[l];
  return '<svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" stroke="currentColor" fill="none" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2 22 7.5v9L12 22 2 16.5v-9zM2 7.5 12 13l10-5.5M12 13v9M7 5l10 5.5"/></svg><span>'+w[1]+'</span>'
+}
+
+// A contemporary study of recursive ornament. 0 is a single seed.
+// For each child, translate 3R/2 in a multiple of 45° and scale by 1/4.
+// Descendants live inside discs of radius 2R. Adjacent discs are disjoint,
+// and every child disc touches its parent rosette at the outer tip.
+function fractalPanel(depth = 0) {
+  const d = Math.max(0, Math.min(3, Math.trunc(Number(depth)) || 0));
+  const uid = 'shamsa' + d + '-';
+  const spin = (count, fn) => Array.from({length:count}, (_, i) =>
+    '<g transform="rotate(' + (360*i/count) + ')">' + fn(i) + '</g>').join('');
+  const stamp = (id, transform = '') => '<use xlink:href="#'+uid+id+'" transform="'+transform+'"/>';
+  const refs = s => s.replaceAll('url(#@', 'url(#' + uid);
+  const circle = (r, color, weight) =>
+    '<circle cx="0" cy="0" r="'+r+'" fill="none" stroke="'+color+'" stroke-width="'+weight+'"/>';
+  const polygon = (r1, r2) => Array.from({length:16}, (_, i) => {
+    const angle = i * Math.PI / 8;
+    const r = i%2 ? r2 : r1;
+    return (i?'L':'M')+(Math.sin(angle)*r).toFixed(4)+','+(-Math.cos(angle)*r).toFixed(4);
+  }).join('')+'Z';
+  const oct = (r, fill, stroke, weight, ratio = Math.sqrt(2-Math.SQRT2)) =>
+    '<path d="'+polygon(r, r*ratio)+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+weight+'"/>';
+  const little = '<path d="M0 -6 L1.5 -1.5 6 0 1.5 1.5 0 6 -1.5 1.5 -6 0 -1.5 -1.5 Z"/>';
+  const flower =
+    // The long leaves and the small inset tiles share the same radial grid.
+    oct(99.4, '#071d37','#f1cd76',1.1,.651) +
+    spin(8, () => '<g transform="rotate(22.5)">'+
+      '<path d="M0 -77 L14 -58 0 -34 -14 -58 Z" fill="#063957" stroke="#e9c26b" stroke-width="1.3"/>'+
+      '<path d="M0 -73 L9 -58 0 -50 -9 -58 Z" fill="url(#@lapis)" stroke="#e1b766" stroke-width="1"/>'+
+      '<path d="M0 -69 L3 -60 0 -55 -3 -60 Z" fill="#8ee6d5"/>'+
+      '<circle cy="-81" r="1.3" fill="#ffe5a3"/></g>')+
+    oct(93,'#092739','url(#@metal)',3,.635) +
+    oct(87,'#156767','#ffebb3',1,.63) +
+    spin(8, i => '<path d="M0 -86 L20.9 -50.6 0 -25 -20.9 -50.6 Z" fill="url(#@jade)" stroke="#042c42" stroke-width="1"/>'+
+      '<path d="M0 -85 L.1 -28 -20.6 -50.6 Z" fill="#81f9e1" opacity="'+(i%2?'.23':'.14')+'"/>'+
+      '<path d="M0 -47 L-9 -56 0 -79 9 -56 Z" fill="#075769" stroke="#e8db94" stroke-width="1"/>'+
+      '<path d="M0 -76 L5 -58 0 -54 -5 -58 Z" fill="#85f6e1"/>'+
+      '<path d="M0 -75 L0 -55 -4 -58 Z" fill="#42b9ba"/>'+
+      '<path d="M0 -89 L0 -93" stroke="#fffad0" stroke-width="1.1"/>'+
+      '<rect x="-1.4" y="-51.4" width="2.8" height="2.8" fill="#ffe7a2" transform="rotate(45 0 -50)"/>') +
+    spin(8, () => '<g transform="rotate(22.5)">'+
+      '<path d="M0 -56 L24 -25 0 -18 -24 -25 Z" fill="url(#@metal)" stroke="#172d36" stroke-width=".9"/>'+
+      '<path d="M0 -50 L12 -29 0 -19 -12 -29 Z" fill="url(#@lapis)" stroke="#fff3c6" stroke-width="1.3"/>'+
+      '<path d="M0 -46 L4 -32 0 -28 -4 -32 Z" fill="#f3c071"/></g>') +
+    oct(45,'url(#@metal)','#15393d',1,.571) +
+    oct(38,'url(#@lapis)','#fff3c0',1,.575) +
+    spin(8,()=>'<path d="M0 -33 L5 -18 0 -12 -5 -18 Z" fill="#fff0c5" stroke="#cf8d42" stroke-width=".6"/>') +
+    oct(17,'#10adac','#f9d38c',1.4,.735)+oct(12,'#063d5e','#fff0bd',1,.6)+
+    '<g fill="#fff5bd">'+little+'</g>';
+  const corner =
+    '<g fill="none" stroke-linejoin="miter">'+
+      '<path d="M22 230V49L49 22H279L201 54 132 123 99 202 72 230" stroke="#ac904f" stroke-width=".95"/>'+
+      '<path d="M32 159V39H153L87 104Z" fill="#104c6e" stroke="#c7a56b" opacity=".55"/>'+
+      '<path d="M38 153V45H147L82 87Z" fill="#117773" stroke="#f4c87c" opacity=".55"/>'+
+      '<path d="M22 49L86 49 86 84 49 84 49 22M22 100L100 22 M22 127L127 22M22 154L154 22 M22 181L181 22 M22 208L208 22 M35 22L114 101M22 35L101 114M22 89L74 141M89 22L141 74" stroke="#9ebebe" stroke-width=".7" opacity=".43"/>'+
+      '<path d="M22 76L63 34 104 76 63 117Z M22 76H63V117 M63 34V76H104" stroke="#d3b57c" opacity=".72"/>'+
+      '<path d="M30 230L45 168 125 87 173 39 230 30" stroke="#d6ba74" stroke-width=".75" opacity=".6"/>'+
+      '<path d="M135 60L176 40 152 65 111 84Z M60 135L40 176 65 152 84 111Z" stroke="#b6a578" stroke-width=".7" fill="#198f90" opacity=".74"/>'+
+      '<path d="M187 61L137 111 168 71Z M113 141L91 190 100 155Z" fill="url(#@metal)" opacity=".76"/>'+
+      '<path d="M35 35L72 54 82 86 53 73Z" stroke="#b99a5e" fill="#0f5266"/>'+
+      '<path d="M35 35L72 54 82 86Z" fill="url(#@metal)"/>'+
+      '<circle cx="85" cy="85" r="2.3" fill="#eac57f"/>'+
+      '<path d="M124 151L119 175 125 204 116 230 103 202Z" fill="#0b807f" stroke="#d2b377" stroke-width=".65"/>'+
+      '<path d="M124 151L103 202 116 230Z" fill="#0f4464" stroke="#d2b377" stroke-width=".6"/>'+
+      '<path d="M22 230L63 178 55 230 M22 230L55 230 55 220 45 230" stroke="#bd995d" stroke-width=".7" fill="#16446c"/>'+
+      '<path d="M55 213L57 199 40 221Z" fill="#cfa45e"/>'+
+    '</g>';
+  // Recursive references keep the markup small. Each level contains a complete
+  // copy of the preceding level centred on each of its eight directions.
+  let branch = '<g id="'+uid+'level0">'+stamp('flower')+'</g>';
+  for(let j=1; j<=d; ++j) {
+    branch += '<g id="'+uid+'level'+j+'">'+
+      spin(8,()=>stamp('level'+(j-1),'translate(0 -150) scale(.25)'))+
+      stamp('flower')+'</g>';
+  }
+  return refs('<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 720 460" role="img" focusable="false" preserveAspectRatio="xMidYMid meet">'+
+    '<defs>'+
+    '<radialGradient id="'+uid+'sky" r=".7"><stop stop-color="#104565"/><stop offset=".62" stop-color="#072139"/><stop offset="1" stop-color="#02131f"/></radialGradient>'+
+    '<linearGradient id="'+uid+'metal" x1=".12" y1=".08" x2=".85" y2=".91"><stop stop-color="#b97439"/><stop offset=".26" stop-color="#fcd583"/><stop offset=".48" stop-color="#fff7be"/><stop offset=".7" stop-color="#dc9b44"/><stop offset="1" stop-color="#ffeb9c"/></linearGradient>'+
+    '<linearGradient id="'+uid+'jade" x2="0" y2="1"><stop stop-color="#68efe6"/><stop offset=".55" stop-color="#0cb8b4"/><stop offset="1" stop-color="#026778"/></linearGradient>'+
+    '<linearGradient id="'+uid+'lapis" x2=".25" y2=".95"><stop stop-color="#178bb9"/><stop offset=".52" stop-color="#164997"/><stop offset="1" stop-color="#082471"/></linearGradient>'+
+    '<pattern id="'+uid+'tile" width="1" height="1" viewBox="-100 -100 200 200">'+flower+'</pattern>'+
+    '<rect id="'+uid+'flower" x="-100" y="-100" width="200" height="200" fill="url(#@tile)"/>'+branch+'</defs>'+
+    '<rect width="720" height="460" fill="url(#@sky)"/>'+
+    '<rect x="3" y="3" width="714" height="454" stroke="#a3834f" stroke-width=".8" fill="none"/>'+
+    '<rect x="6" y="6" width="708" height="448" stroke="#368289" stroke-width=".55" fill="none"/>'+
+    ['','translate(720 0) scale(-1 1)','translate(0 460) scale(1 -1)','translate(720 460) scale(-1 -1)'].map(t=>'<g transform="'+t+'">'+corner+'</g>').join('')+
+    '<g transform="translate(360 230)">'+
+    circle(219,'#7aa7ae',.5) + circle(222.5,'#ba944e',.6) +
+    spin(8,()=>'<path fill="none" stroke="#abcfce" opacity=".29" stroke-width=".6" d="M0 -221V-87M0 -109L-77 -77"/>'+
+      '<g transform="rotate(22.5)">'+
+      '<path d="M0 -218L23 -164 0 -81 -23 -164 Z M0 -218V-81" fill="none" stroke="#e3c47f" opacity=".33" stroke-width=".65"/>'+
+      '<path d="M0 -206L4 -186 0 -157 -4 -186 Z" fill="url(#@metal)" opacity=".83"/>'+
+      '<circle cy="-150" r="1.7" fill="#eac372"/></g>')+
+    stamp('level'+d,'scale(1.08)')+'</g></svg>');
+}
+
+// A proportional alif. One vertical diamond diagonal is one unit.
+function lessonAlif(){
+ const guide=(x,y,scale,offset)=>'<g transform="translate('+x+' '+y+') scale('+scale+')">'+
+ '<path stroke="#92642f" opacity=".68" fill="none" stroke-width="1.2" stroke-dasharray="4 5" d="M-32 0H84M-32 294H84"/>'+
+ '<path fill="#131e24" d="M-15 0Q-3 4 9 20L9 28Q29 23 34 12Q35 35 8 38C8 126 15 207 13 247Q12 281 1 294C3 258 -5 156 -10 74L-14 25Q-17 11 -15 0Z"/>'+
+ Array.from({length:7},(_,j)=>'<path class="measureDot" style="--wait:'+(j*.155+offset)+'s" fill="#992f21" d="M64 '+(j*42+1)+'l20 20-20 20-20-20Z"/>').join('')+'</g>';
+ return '<svg viewBox="0 0 720 415" xmlns="http://www.w3.org/2000/svg">'+
+ '<defs><radialGradient id="paperink"><stop stop-color="#fff5d9"/><stop offset="1" stop-color="#e3c793"/></radialGradient></defs>'+
+ '<rect width="720" height="415" fill="url(#paperink)"/><g fill="none" stroke="#977342"><rect x="9" y="9" width="702" height="397"/><rect x="14" y="14" width="692" height="387"/>'+
+ '<path d="M350 55V186M350 231V360M350 197l11 11-11 11-11-11Z"/></g>'+
+ guide(168,134,.5,.1)+guide(485,60,1,1.35)+'</svg>';
+}
+function atelierPanel(r,fn){
+ const panel=r.panel;if(!panel)return '';
+ let inner='';
+ if(panel==='alif')inner=lessonAlif();
+ if(panel==='panel')inner='<img class="wholeWork" src="art/'+fn+'" alt="The Met · 2024.347">';
+ if(panel==='mirror')inner='<div class="inkMirror"><img src="art/'+fn+'" alt="The Met · 2024.347"><i></i></div>';
+ if(panel==='bird')inner='<div class="plumage"><img src="art/'+fn+'" alt="The Met · 67.266.7.8r"></div>';
+ if(panel==='tile')inner='<img class="wholeWork" src="art/'+fn+'" alt="Darb-i Imam">';
+ if(panel.startsWith('star')) inner=fractalPanel(+panel.slice(-1)).replace('viewBox="0 0 720 460"','viewBox="106 0 508 460"').replaceAll('xlink:href="#shamsa'+panel.slice(-1)+'-level0"', 'class="rosetteBirth" xlink:href="#shamsa'+panel.slice(-1)+'-level0"');
+ if(panel==='branch') inner=fractalPanel(3).replace('viewBox="0 0 720 460"','viewBox="299 13 122 110"');
+ return '<div class="model atelier8 '+panel+'">'+inner+'</div>';
 }

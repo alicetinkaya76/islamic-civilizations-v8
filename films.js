@@ -975,7 +975,7 @@ window.FILMS = [
    "Le réservoir se remplit. Le flotteur monte et actionne un levier.",
    "La porte s’ouvre. Voici le savon ! C’est l’eau qui a ouvert la porte."
   ],
-  "slide7": 24,
+  "slide7": 27,
   "name": "The peacock basin",
   "names": {
    "tr": "Tavus kuşlu otomatik lavabo",
@@ -1067,7 +1067,7 @@ window.FILMS = [
    "Le bol s’alourdit et coule. Il tire sur un fil qui libère une bille.",
    "Le dragon s’incline. Écoutez."
   ],
-  "slide7": 25,
+  "slide7": 28,
   "name": "The elephant clock",
   "names": {
    "tr": "Filli su saati",
@@ -1159,7 +1159,7 @@ window.FILMS = [
    "Sur la paroi plus froide de l’alambic, la vapeur forme des gouttes.",
    "Les gouttes glissent dans le tube. Le flacon recueille l’eau de rose."
   ],
-  "slide7": 28,
+  "slide7": 31,
   "name": "The rosewater still",
   "names": {
    "tr": "Gül suyu imbiği",
@@ -1251,7 +1251,7 @@ window.FILMS = [
    "Suivez l’aiguille courbe dans le tissu. Où passe le fil ?",
    "Le fil se tend et rapproche les deux bords du tissu."
   ],
-  "slide7": 32,
+  "slide7": 35,
   "name": "Al-Zahrawi’s instruments",
   "names": {
    "tr": "Zehrâvî’nin aletleri",
@@ -1343,7 +1343,7 @@ window.FILMS = [
    "Les leviers ouvrent et ferment les trous de la flûte. La note change.",
    "Le deuxième tour a commencé. Reconnaissez-vous la mélodie ?"
   ],
-  "slide7": 41,
+  "slide7": 44,
   "name": "The Banu Musa flute",
   "names": {
    "tr": "Mûsâ kardeşlerin flütü",

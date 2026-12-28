@@ -216,3 +216,15 @@ body.focused :is(#analyticsChoice,#analyticsSettings),body.watching :is(#analyti
 #stage .return8{position:absolute;top:51%;left:50%;transform:translate(-50%,-50%);z-index:7;display:flex;align-items:center;background:#f5d292;color:#082222;font-size:23px;font-weight:600;box-shadow:0 3px 14px #0005;border-radius:8px;padding:.5em 1em}
 #stage .return8[hidden],#stage .resume7[hidden]{display:none}
 @media(max-width:720px){#stage .return8{top:77%;font-size:14px;width:max-content;max-width:90%}}
+
+@media(max-aspect-ratio:1/1) and (max-width:880px){
+ #stage .slide.vista.foundation8 .landscape{background-position:65% 45%;height:min(46vw,28vh)}
+ #stage .slide.chart.withArt8 .nameblock,#stage .slide .model.atelier8{position:relative;inset:auto;width:100%;max-width:100%}
+ #stage .slide .model.atelier8{height:min(57vw,30vh);max-height:none;flex:none}
+ #stage .slide .model.atelier8.panel{height:min(36vw,30vh)}
+ #stage .slide .model.atelier8 svg{max-width:100%;display:block}
+ #stage .slide .model.atelier8 .inkMirror,#stage .slide .model.atelier8 .plumage{height:95%}
+}
+@media(max-aspect-ratio:1/1) and (max-width:880px){
+ #stage .slide.starview8 .model.atelier8{height:min(70vw,32vh);align-self:center;aspect-ratio:508/460;max-width:100%;outline:none}
+}
